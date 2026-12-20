@@ -1,0 +1,175 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+}
+
+nav {
+    background: #1b4965;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+nav h2 {
+    margin-right: auto;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.form-container {
+    width: 500px;
+    max-width: 95%;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.form-container h2 {
+    text-align: center;
+}
+
+.error {
+    color: #b02a37;
+}
+
+.success {
+    color: #1e7e34;
+}
+
+form p.error,
+form p.success {
+    font-weight: bold;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button,
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #1b4965;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.dashboard {
+    padding: 30px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    width: 250px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.card p {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.table-container {
+    width: 95%;
+    margin: 40px auto;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+th {
+    background: #1b4965;
+    color: white;
+}
+
+.patient-result {
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.report {
+    width: 800px;
+    max-width: 95%;
+    margin: 30px auto;
+    padding: 40px;
+    background: white;
+}
+
+@media print {
+
+    button,
+    .no-print {
+        display: none;
+    }
+
+    .report {
+        width: 100%;
+        margin: 0;
+    }
+}
+
+@media screen and (max-width: 700px) {
+
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav h2 {
+        margin-right: 0;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+}
